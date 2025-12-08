@@ -32,9 +32,11 @@ class WhoAmI {
 ```
 
 
-I approach development with a focus on clarity, scalability, and real user impact. My work gravitates toward mobile-forward architectures, clean code patterns, and modern Flutter tooling. I constantly refine my craft through experimenting with new technologies, contributing to open-source ideas, and documenting what I learn through the projects I build. My goal is simple: create fast, intuitive, and resilient applications that solve real problems.
+I approach development with a focus on clarity, scalability, and real user impact. My work gravitates toward mobile-forward architectures, clean code patterns, and modern Flutter tooling.
 
-My current focus is building polished, reliable mobile products using modern Flutter practices and clean architectural thinking. I’m driven by a mindset that values clarity, scalability, and purposeful engineering. As I grow, I’m steadily moving toward a broader technical path — aiming to evolve into a software engineer and eventually a system architect who can design, structure, and lead complex, high-impact solutions. Every project I build today is a step toward that long-term vision.
+My current focus is building polished, reliable mobile products using modern Flutter practices and clean architectural thinking.
+
+As I grow, I’m steadily moving toward a broader technical path — aiming to evolve into a software engineer and eventually a system architect who can design, structure, and lead complex, high-impact solutions.
 
 ---
 
