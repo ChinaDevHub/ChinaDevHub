@@ -7,7 +7,7 @@
 ```dart
 class WhoAmI {
   final String name = 'Cingiz Zaidov';
-  final String currentWork = 'Building mobile apps with Flutter';
+  final String currentWork = 'Building mobile apps with Kotlin, Flutter ';
   final List<String> hobbies = [
     'Designing UIs',
     'Learning new technologies',
@@ -32,9 +32,9 @@ class WhoAmI {
 ```
 
 
-I approach development with a focus on clarity, scalability, and real user impact. My work gravitates toward mobile-forward architectures, clean code patterns, and modern Flutter tooling.
+I approach development with a focus on clarity, scalability, and real user impact. My work gravitates toward mobile-forward architectures, clean code patterns, and modern development tooling.
 
-My current focus is building polished, reliable mobile products using modern Flutter practices and clean architectural thinking.
+My current focus is building polished, reliable mobile products using modern Kotlin practices and clean architectural thinking.
 
 As I grow, I’m steadily moving toward a broader technical path — aiming to evolve into a software engineer and eventually a system architect who can design, structure, and lead complex, high-impact solutions.
 
